@@ -1,6 +1,6 @@
-# 🎯 Smart Surveillance System — Real-Time Face Recognition
+# 🎯 AI Criminal Detection System — Real-Time Face Recognition
 
-A production-grade, real-time face recognition surveillance system built with Python. It uses the **ArcFace** deep learning model for high-accuracy face embeddings, **FAISS** for blazing-fast similarity search, and a modular architecture designed for scalability and maintainability.
+A production-grade, AI-powered criminal detection and face recognition system built with Python. It uses the **ArcFace** deep learning model for high-accuracy face embeddings, **FAISS** for blazing-fast similarity search, and a modular architecture designed for scalability and maintainability.
 
 ---
 
